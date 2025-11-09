@@ -1,0 +1,42 @@
+[
+    {
+        "customer_id": "CUST001",
+        "credit_score": 780
+    },
+    {
+        "customer_id": "CUST002",
+        "credit_score": 720
+    },
+    {
+        "customer_id": "CUST003",
+        "credit_score": 810
+    },
+    {
+        "customer_id": "CUST004",
+        "credit_score": 690
+    },
+    {
+        "customer_id": "CUST005",
+        "credit_score": 755
+    },
+    {
+        "customer_id": "CUST006",
+        "credit_score": 710
+    },
+    {
+        "customer_id": "CUST007",
+        "credit_score": 735
+    },
+    {
+        "customer_id": "CUST008",
+        "credit_score": 765
+    },
+    {
+        "customer_id": "CUST009",
+        "credit_score": 700
+    },
+    {
+        "customer_id": "CUST010",
+        "credit_score": 680
+    }
+]

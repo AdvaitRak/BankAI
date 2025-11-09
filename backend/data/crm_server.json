@@ -1,0 +1,252 @@
+[
+    {
+        "customer_id": "CUST001",
+        "name": "Amit Verma",
+        "age": 32,
+        "city": "Mumbai",
+        "phone": "9876543210",
+        "email": "amit.v@gmail.com",
+        "pan": "AVP1234K",
+        "address": "101, Palm Heights, Mumbai",
+        "monthly_income": 85000,
+        "current_loan_details": {
+            "total_active_loans": 1,
+            "total_monthly_outflow": 15000,
+            "loan_summary": [
+                {
+                    "loan_type": "Home Loan",
+                    "loan_amount": 2500000,
+                    "remaining_tenure_months": 60,
+                    "monthly_emi": 22500,
+                    "interest_rate": 8.5,
+                    "institution": "HDFC Bank"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST002",
+        "name": "Priya Sharma",
+        "age": 28,
+        "city": "Delhi",
+        "phone": "9823012345",
+        "email": "priya.s@gmail.com",
+        "pan": "PSR4567L",
+        "address": "54, Nehru Place, Delhi",
+        "monthly_income": 65000,
+        "current_loan_details": {
+            "total_active_loans": 2,
+            "total_monthly_outflow": 23000,
+            "loan_summary": [
+                {
+                    "loan_type": "Auto Loan",
+                    "loan_amount": 850000,
+                    "remaining_tenure_months": 24,
+                    "monthly_emi": 15000,
+                    "interest_rate": 9.5,
+                    "institution": "ICICI Bank"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST003",
+        "name": "Rohit Nair",
+        "age": 35,
+        "city": "Bangalore",
+        "phone": "9998877665",
+        "email": "rohit.n@outlook.com",
+        "pan": "RNM8910Q",
+        "address": "33, MG Road, Bangalore",
+        "monthly_income": 90000,
+        "current_loan_details": {
+            "total_active_loans": 1,
+            "total_monthly_outflow": 12000,
+            "loan_summary": [
+                {
+                    "loan_type": "Home Loan",
+                    "loan_amount": 1800000,
+                    "remaining_tenure_months": 48,
+                    "monthly_emi": 20000,
+                    "interest_rate": 8.0,
+                    "institution": "Axis Bank"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST004",
+        "name": "Sneha Kulkarni",
+        "age": 30,
+        "city": "Pune",
+        "phone": "9811122233",
+        "email": "sneha.k@yahoo.com",
+        "pan": "SKK2233B",
+        "address": "22, Baner, Pune",
+        "monthly_income": 75000,
+        "current_loan_details": {
+            "total_active_loans": 1,
+            "total_monthly_outflow": 18000,
+            "loan_summary": [
+                {
+                    "loan_type": "Personal Loan",
+                    "loan_amount": 400000,
+                    "remaining_tenure_months": 20,
+                    "monthly_emi": 18000,
+                    "interest_rate": 12.0,
+                    "institution": "Tata Capital"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST005",
+        "name": "Arjun Mehta",
+        "age": 40,
+        "city": "Chennai",
+        "phone": "9898989898",
+        "email": "arjun.m@gmail.com",
+        "pan": "ARM5566N",
+        "address": "7, Anna Nagar, Chennai",
+        "monthly_income": 120000,
+        "current_loan_details": {
+            "total_active_loans": 3,
+            "total_monthly_outflow": 40000,
+            "loan_summary": [
+                {
+                    "loan_type": "Home Loan",
+                    "loan_amount": 3500000,
+                    "remaining_tenure_months": 72,
+                    "monthly_emi": 55000,
+                    "interest_rate": 9.0,
+                    "institution": "SBI"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST006",
+        "name": "Riya Singh",
+        "age": 29,
+        "city": "Kolkata",
+        "phone": "9000011223",
+        "email": "riya.singh@live.com",
+        "pan": "RSG7788C",
+        "address": "8, Salt Lake, Kolkata",
+        "monthly_income": 70000,
+        "current_loan_details": {
+            "total_active_loans": 2,
+            "total_monthly_outflow": 16000,
+            "loan_summary": [
+                {
+                    "loan_type": "Auto Loan",
+                    "loan_amount": 900000,
+                    "remaining_tenure_months": 36,
+                    "monthly_emi": 16000,
+                    "interest_rate": 9.8,
+                    "institution": "HDFC Bank"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST007",
+        "name": "Manish Gupta",
+        "age": 45,
+        "city": "Jaipur",
+        "phone": "9876500011",
+        "email": "manish.g@rediffmail.com",
+        "pan": "MGH9900D",
+        "address": "44, Vaishali Nagar, Jaipur",
+        "monthly_income": 110000,
+        "current_loan_details": {
+            "total_active_loans": 1,
+            "total_monthly_outflow": 25000,
+            "loan_summary": [
+                {
+                    "loan_type": "Business Loan",
+                    "loan_amount": 1500000,
+                    "remaining_tenure_months": 60,
+                    "monthly_emi": 30000,
+                    "interest_rate": 11.0,
+                    "institution": "Kotak Bank"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST008",
+        "name": "Pooja Patel",
+        "age": 33,
+        "city": "Ahmedabad",
+        "phone": "9911223344",
+        "email": "pooja.p@tatacapital.com",
+        "pan": "PPT3344X",
+        "address": "19, SG Highway, Ahmedabad",
+        "monthly_income": 80000,
+        "current_loan_details": {
+            "total_active_loans": 0,
+            "total_monthly_outflow": 0,
+            "loan_summary": [
+                {
+                    "loan_type": "None",
+                    "loan_amount": 0,
+                    "remaining_tenure_months": 0,
+                    "monthly_emi": 0,
+                    "interest_rate": 0,
+                    "institution": "None"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST009",
+        "name": "Karan Bansal",
+        "age": 31,
+        "city": "Hyderabad",
+        "phone": "9887766554",
+        "email": "karan.bansal@gmail.com",
+        "pan": "KBS6677Z",
+        "address": "12, Banjara Hills, Hyderabad",
+        "monthly_income": 95000,
+        "current_loan_details": {
+            "total_active_loans": 1,
+            "total_monthly_outflow": 17000,
+            "loan_summary": [
+                {
+                    "loan_type": "Home Loan",
+                    "loan_amount": 1200000,
+                    "remaining_tenure_months": 48,
+                    "monthly_emi": 19000,
+                    "interest_rate": 8.7,
+                    "institution": "Axis Bank"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "CUST010",
+        "name": "Neha Iyer",
+        "age": 27,
+        "city": "Lucknow",
+        "phone": "9812345678",
+        "email": "neha.iyer@outlook.com",
+        "pan": "NIY8899H",
+        "address": "3, Gomti Nagar, Lucknow",
+        "monthly_income": 60000,
+        "current_loan_details": {
+            "total_active_loans": 1,
+            "total_monthly_outflow": 14000,
+            "loan_summary": [
+                {
+                    "loan_type": "Auto Loan",
+                    "loan_amount": 700000,
+                    "remaining_tenure_months": 30,
+                    "monthly_emi": 14000,
+                    "interest_rate": 9.3,
+                    "institution": "ICICI Bank"
+                }
+            ]
+        }
+    }
+]
